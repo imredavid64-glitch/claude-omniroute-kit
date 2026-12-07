@@ -6,6 +6,8 @@ One command sets up **Claude Code behind a local [OmniRoute](https://www.npmjs.c
 - **Token optimization.** [RTK](https://github.com/rtk-ai/rtk) condenses Bash/tool output; OmniRoute's conservative compression (lite + session-dedup) trims the rest.
 - **Secure by default.** Fresh secrets per machine, storage encryption on, API key required, bound to loopback only.
 
+> **Start here:** [SETUP.md](SETUP.md) is the quick-start (prereqs, per-OS steps, installer download links). [GUIDE.md](GUIDE.md) is the manual fallback if the installer fails on your machine (macOS/Linux paths are untested on real hardware).
+
 ## Double-click installers (.exe / .pkg)
 
 For people who don't want a terminal: one file to open.
